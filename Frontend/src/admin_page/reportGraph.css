@@ -1,0 +1,110 @@
+/* General Wrapper */
+.graph-wrapper {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Header Section */
+.graph-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.graph-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+  color: #1f2937;
+}
+
+.graph-header select {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.graph-header select:hover {
+  border-color: #3b82f6;
+  background: #eef2ff;
+}
+
+/* Loading & No Data */
+.loading, .no-data {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #6b7280;
+  padding: 3rem 0;
+}
+
+/* Tooltip Custom */
+.recharts-tooltip-wrapper {
+  font-size: 0.9rem;
+  background: #111827;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Legend Custom */
+.recharts-legend-wrapper {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Base font sizes */
+.graph-header h2 {
+  font-size: 1.6rem; /* default desktop */
+}
+
+.graph-header select {
+  font-size: 0.95rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .graph-wrapper {
+    padding: 1rem;
+  }
+
+  .graph-header {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .graph-header h2 {
+    font-size: 1.2rem; /* smaller for mobile */
+  }
+
+  .graph-header select {
+    font-size: 0.85rem;
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .loading, .no-data {
+    font-size: 0.95rem;
+    padding: 2rem 0;
+  }
+}
+
+/* Optional: smaller chart height on mobile */
+@media (max-width: 480px) {
+  .recharts-wrapper {
+    height: 300px !important;
+  }
+}

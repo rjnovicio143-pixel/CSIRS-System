@@ -1,0 +1,166 @@
+.notifications-page {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9fafc;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.notif-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.clear-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
+
+/* Scrollable list */
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.notifications-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 6px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb:hover {
+  background-color: #9ca3af;
+}
+
+/* Notification card */
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border-radius: 12px;
+  padding: 12px 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+  position: relative;
+}
+
+.notification-card.unread {
+  background-color: #f0f8ff;
+}
+
+/* Notification card hover (no movement, only color change) */
+.notification-card:hover {
+  background-color: #e0f2fe; /* light blue highlight for hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* soft shadow for depth */
+}
+
+
+/* Icon & unread dot */
+.notif-icon {
+  font-size: 1.4rem;
+  position: relative;
+}
+
+.unread-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+/* Notification content */
+.notif-content {
+  flex: 1;
+  cursor: pointer;
+}
+
+.notif-message {
+  font-size: 0.95rem;
+  color: #374151;
+  margin: 0 0 4px;
+}
+
+.notif-time {
+  font-size: 0.82rem;
+  color: #9ca3af;
+}
+
+/* Three-dot menu */
+.notif-menu {
+  margin-left: auto;
+  position: relative;
+}
+
+.three-dots {
+  cursor: pointer;
+  font-size: 20px;
+  user-select: none;
+  padding: 4px;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  min-width: 140px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 50;
+}
+
+.menu-dropdown button {
+  padding: 10px 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.95rem;
+  color: #374151;
+  transition: background 0.2s;
+}
+
+.menu-dropdown button:hover {
+  background-color: #f3f4f6;
+}
+
+/* No notifications message */
+.no-notif {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.1rem;
+  padding: 40px 0;
+}

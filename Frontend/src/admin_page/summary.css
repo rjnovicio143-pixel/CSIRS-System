@@ -1,0 +1,132 @@
+/* === Summary Page === */
+.summary-page {
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.summary-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: left;
+  color: #1e293b;
+}
+
+/* === Card Grid === */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.summary-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #3b82f6;
+  box-shadow: 0 6px 14px rgba(59, 130, 246, 0.15);
+}
+
+.summary-card.active {
+  border: 2px solid #2563eb;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.2);
+}
+
+.summary-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.summary-card p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* === Details Section === */
+.category-details {
+  margin-top: 35px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.3s ease;
+}
+
+.category-details h2 {
+  font-size: 1.4rem;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+/* === Table === */
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.summary-table th,
+.summary-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.summary-table th {
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+}
+
+.summary-table tr:hover {
+  background: #f8fafc;
+}
+
+.status {
+  font-weight: 600;
+  text-transform: capitalize;
+  border-radius: 6px;
+  padding: 4px 8px;
+  display: inline-block;
+}
+
+/* Status Colors */
+.status.pending {
+  color: #b45309;
+  background-color: #fef3c7;
+}
+
+.status.in-progress {
+  color: #1d4ed8;
+  background-color: #dbeafe;
+}
+
+.status.resolved {
+  color: #15803d;
+  background-color: #dcfce7;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

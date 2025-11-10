@@ -1,0 +1,190 @@
+/* ===== Profile Layout ===== */
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* full viewport height */
+  background: #f5f7fb;
+  overflow: hidden; /* prevent body scroll */
+  font-family: "Poppins", sans-serif;
+}
+
+.profile-container {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 60px); /* leave space for Navbar */
+  overflow: hidden; /* lock layout */
+}
+
+/* ===== Sidebar ===== */
+.profile-sidebar {
+  width: 280px;
+  background: #1e293b;
+  color: #fff;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  border-right: 3px solid #0ea5e9;
+  height: 100%;
+  position: sticky;
+  top: 0;
+  overflow-y: auto; /* optional: scroll if too long */
+}
+
+.profile-card {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-photo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+.profile-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.profile-fullname {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.profile-details p {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.role-badge {
+  display: inline-block;
+  background: #0ea5e9;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 10px;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* ===== Sidebar Menu ===== */
+.profile-menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.profile-menu li {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.profile-menu li:hover {
+  background: #334155;
+}
+
+.profile-menu li.active {
+  background: #0ea5e9;
+  color: white;
+  box-shadow: 0 0 8px #0ea5e980;
+}
+
+/* ===== Main Section ===== */
+.profile-feed {
+  flex: 1;
+  background: #f8fafc;
+  padding: 2rem;
+  overflow-y: auto; /* ✅ scrollable section */
+  max-height: calc(100vh - 60px); /* ✅ keeps inside view */
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
+}
+
+.feed-header h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+/* ===== Activity Table (Scrollable Box) ===== */
+.activity-table-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  overflow-y: auto; /* ✅ make inner content scroll only */
+  max-height: 65vh; /* ✅ set visible limit */
+  padding-bottom: 10px;
+}
+
+/* Nice scrollbar for the activity box */
+.activity-table-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.activity-table-container::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 8px;
+}
+
+.activity-table-container::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.activity-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.activity-table thead th {
+  background: #0ea5e9;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  position: sticky;
+  top: 0; /* ✅ header stays visible */
+  z-index: 2;
+}
+
+.activity-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.activity-table tr:hover {
+  background: #f9fafb;
+}
+
+/* ===== Status Badges ===== */
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.login {
+  background: #22c55e;
+  color: white;
+}
+
+.badge.portal {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ===== Help Section ===== */
+.help-section {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}

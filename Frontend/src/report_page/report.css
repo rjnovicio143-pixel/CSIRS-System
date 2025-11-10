@@ -1,0 +1,226 @@
+/* ===== Report Page Layout ===== */
+
+.report-page {
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #e0f7fa);
+  color: #000;
+  padding: 0;
+}
+
+/* ===== Main Content Wrapper ===== */
+.report-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex: 1;
+  padding: 30px;
+  overflow: hidden; /* ✅ no scroll outside container */
+}
+
+/* ===== Title ===== */
+.report-title {
+  margin: 20px 0 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #0056b3;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ===== Left Form Section (Scrollable) ===== */
+.report-form {
+  flex: 2;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  overflow-y: auto; /* ✅ scroll only inside form */
+  max-height: calc(100vh - 140px);
+  transition: all 0.3s ease;
+  scrollbar-width: thin;
+  scrollbar-color: #0078ff #f0f9ff;
+}
+
+/* ===== Form Content ===== */
+.form-section {
+  margin-bottom: 20px;
+}
+
+.form-section h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0056b3;
+}
+
+.report-form label {
+  display: block;
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.report-form textarea,
+.report-form input,
+.report-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1.5px solid #b0c4de;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.report-form textarea:focus,
+.report-form input:focus,
+.report-form select:focus {
+  border-color: #0078ff;
+  box-shadow: 0 0 6px rgba(0, 120, 255, 0.3);
+  outline: none;
+}
+
+input.error,
+textarea.error,
+select.error {
+  border-color: #ff4d4d;
+  background-color: #fff6f6;
+}
+
+.error-message {
+  color: #ff4d4d;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* ===== Buttons ===== */
+.form-footer {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.submit-btn,
+.emergency-btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #0078ff, #00bcd4);
+  color: white;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 120, 255, 0.3);
+}
+
+.emergency-btn {
+  background: linear-gradient(135deg, #ff3b30, #ff6f61);
+  color: white;
+}
+
+.emergency-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.3);
+}
+
+/* ===== Right Notification Section (Scrollable) ===== */
+.report-notifications {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  max-height: calc(100vh - 140px);
+  overflow: hidden; /* ✅ keep inside fixed */
+}
+
+/* Inner scrollable content */
+.report-notifications-content {
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #90caf9 #e3f2fd;
+}
+
+/* Sticky title inside */
+.report-notifications h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0056b3;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  margin-bottom: 12px;
+  padding: 10px 0;
+  z-index: 2;
+}
+
+/* Notifications list */
+.report-notifications-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.report-notifications-content li {
+  background: linear-gradient(135deg, #c8e6ff, #e3f2fd);
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 12px;
+  color: #003366;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.report-notifications-content li:hover {
+  transform: translateX(5px);
+}
+
+/* Button always visible */
+.clear-btn {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #ff3b30, #ff6f61);
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.clear-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 59, 48, 0.3);
+}
+
+/* ===== Optional: Custom scrollbar styling ===== */
+.report-form::-webkit-scrollbar,
+.report-notifications-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.report-form::-webkit-scrollbar-thumb,
+.report-notifications-content::-webkit-scrollbar-thumb {
+  background: #90caf9;
+  border-radius: 8px;
+}
+
+.report-form::-webkit-scrollbar-thumb:hover,
+.report-notifications-content::-webkit-scrollbar-thumb:hover {
+  background: #64b5f6;
+}

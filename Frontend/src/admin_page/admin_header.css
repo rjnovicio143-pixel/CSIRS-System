@@ -1,0 +1,125 @@
+/* 🧭 MAIN HEADER BAR */
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 220px; /* match your sidebar width */
+  width: calc(100% - 220px); /* full width minus sidebar */
+  height: 60px;
+  background-color: #074994;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+/* --- LEFT SIDE (Logo + Title) --- */
+.admin-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.admin-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* --- RIGHT SIDE (Profile Section) --- */
+.admin-header-right {
+  transform: translateX(-40px); /* 👈 shifts avatar & username 450px to the left */
+}
+
+.admin-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.admin-user:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.admin-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  object-fit: cover;
+}
+
+.admin-username {
+  font-size: 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* --- Dropdown Menu --- */
+.admin-dropdown {
+  position: absolute;
+  right: 0;
+  top: 52px;
+  background-color: white;
+  color: #333;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  width: 180px;
+  animation: fadeIn 0.2s ease;
+}
+
+.admin-dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-dropdown li {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.admin-dropdown li:hover {
+  background-color: #f2f6fc;
+  color: #074994;
+}
+
+.admin-dropdown button,
+.admin-dropdown a {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
